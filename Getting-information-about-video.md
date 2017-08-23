@@ -4,4 +4,7 @@ Basic properties of video file can be read by **VideoInfo** class:
     Console.WriteLine(videoInfo.ToString());
 ```
 Method **.ToString()** join every possible properties and format them. 
-![](https://ibb.co/n4k5XQ)
+
+![](https://image.ibb.co/kc9omk/fileinfo.png)
+
+Creating **VideoInfo** with file that doesn't exist will throw **ArgumentException**.
