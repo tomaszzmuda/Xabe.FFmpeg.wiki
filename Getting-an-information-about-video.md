@@ -2,7 +2,8 @@ Basic properties of video file can be read by **VideoInfo** class:
 ```
 try
 {
-    IVideoInfo videoInfo = new VideoInfo("C:\\samples\\SampleVideo_1280x720_1mb.mp4");
+    string filePath = Path.Combine("C:\\", "samples", "SampleVideo.mp4");
+    IVideoInfo videoInfo = new VideoInfo(filePath);
     Console.WriteLine(videoInfo.ToString());
 }
 catch (ArgumentException e)
