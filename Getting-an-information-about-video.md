@@ -13,5 +13,5 @@ catch (ArgumentException e)
 ```
 Method **.ToString()** connects every possible property and format them. 
 
-![](https://image.ibb.co/kc9omk/fileinfo.png)
+![](https://i.imgur.com/eGpYxdr.png)
 
