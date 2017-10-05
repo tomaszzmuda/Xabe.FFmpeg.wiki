@@ -1,5 +1,6 @@
-Welcome to the Xabe.FFMpeg wiki!
+# Xabe.FFmpeg wiki #
 
 ## Features
-* [Getting information about video](https://github.com/tomaszzmuda/Xabe.FFMpeg/wiki/Getting-an-information-about-video)
-* [Extracting audio or video](https://github.com/tomaszzmuda/Xabe.FFMpeg/wiki/Extracting-audio-or-video)
+* [Getting video properties](Getting_video_properties.md)
+* [Extracting audio](Extracting_audio.md)
+* [Extracting video](Extracting_video.md)
