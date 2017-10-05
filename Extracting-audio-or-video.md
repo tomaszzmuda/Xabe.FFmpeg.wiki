@@ -1,24 +1,14 @@
-The simplest way to extract audio or video from video file is by **IVideoInfo** interface:
-```
-try
-{
-    string rootPath = Path.Combine("C:\\", "samples");
+The simplest way to extract audio video file is by **IConversionHelper**:
 
-    IVideoInfo videoInfo = new VideoInfo(Path.Combine(rootPath, "SampleVideo.mp4"));
-    Console.WriteLine(videoInfo.ExtractVideo(Path.Combine(rootPath, "video.mp4"))
-        ? "Video file created."
-        : "Error. Video file does't created.");
-    Console.WriteLine(videoInfo.ExtractAudio(Path.Combine(rootPath, "audio.mp4"))
-        ? "Audio file created."
-        : "Error. Audio file does't created.");
-}
-catch (IOException ioException)
-{
-    Console.WriteLine(ioException);
-}
-catch (ArgumentException argumentException)
-{
-     Console.WriteLine(argumentException);
-}
-```
-Both effects are possible to create by [Conversions](https://github.com/tomaszzmuda/Xabe.FFMpeg/wiki/Conversions)
+    string inputVideoPath = Path.Combine("D:\\", "Temp", "input.mp4");
+    string outputAudioPath = Path.Combine("D:\\", "Temp", "audio.mp3");
+    var conversionResult = await ConversionHelper.ExtractAudio(inputVideoPath, outputAudioPath).Start();
+
+This effects are possible to create by [Conversions](https://github.com/tomaszzmuda/Xabe.FFMpeg/wiki/Conversions) too:
+
+    string inputVideoPath = Path.Combine("D:\\", "Temp", "input.mp4");
+    string outputAudioPath = Path.Combine("D:\\", "Temp", "audio.mp3");
+    var conversionResult = await new Conversion().SetInput(inputVideoPath)
+     .DisableChannel(Channel.Video)
+     .SetOutput(outputAudioPath)
+     .Start();
