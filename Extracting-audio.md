@@ -1,6 +1,6 @@
 # Extracting audio #
 
-The simplest way to extract audio video file is by **IConversionHelper**:
+The simplest way to extract audio video file is by **ConversionHelper**:
 
     string inputVideoPath = Path.Combine("D:\\", "Temp", "input.mp4");
     string outputAudioPath = Path.Combine("D:\\", "Temp", "audio.mp3");
