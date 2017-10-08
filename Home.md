@@ -5,6 +5,7 @@
 * [Extracting audio](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Extracting-audio)
 * [Extracting video](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Extracting-video)
 * [Changing size](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Changing-size)
+* [Reversing audio and video](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Reversing-audio-and-video)
 
 ## To do ##
 * [Adding audio](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Adding-audio)
@@ -15,7 +16,6 @@
 * [Own arguments](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Own-arguments)
 * [Process control](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Process-control)
 * [Queue conversions](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Queue-conversions)
-* [Reverse](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Reverse)
 * [Snapshots](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Snapshots)
 * [Split video](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Split-video)
 * [Watermarks](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Watermarks)
