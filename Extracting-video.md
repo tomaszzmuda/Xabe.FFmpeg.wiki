@@ -1,6 +1,6 @@
 # Extracting video #
 
-The simplest way to extract video video file is by **IConversionHelper**:
+The simplest way to extract video video file is by **ConversionHelper**:
 
     string inputVideoPath = Path.Combine("D:\\", "Temp", "input.mkv");
     string outputVideoPath = Path.Combine("D:\\", "Temp", "video.mp4");
