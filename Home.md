@@ -4,10 +4,10 @@
 * [Getting video properties](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Getting-video-properties)
 * [Extracting audio](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Extracting-audio)
 * [Extracting video](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Extracting-video)
+* [Changing size](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Changing-size)
 
 ## To do ##
 * [Adding audio](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Adding-audio)
-* [Change size](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Change-size)
 * [Change video speed](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Change-video-speed)
 * [Concatenate videos](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Concatenate-videos)
 * [Conversions](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversions)
