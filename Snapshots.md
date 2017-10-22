@@ -2,7 +2,6 @@ The simplest way to get snapshot is by **ConversionHelper**:
 
             var inputPath = Path.Combine("C:\\", "samples", "video0.mp4");
             var outputPath = Path.Combine("C:\\", "samples", "result.png");
-            var source = new VideoInfo(inputPath);
             var size = new Size(source.VideoProperties.Width, source.VideoProperties.Height);
             var captureTime = TimeSpan.FromSeconds(2);
             var conversionResult = await ConversionHelper.Snapshot(inputPath, outputPath, size, captureTime).Start();
@@ -15,7 +14,6 @@ The same result can be created by [Conversion](https://github.com/tomaszzmuda/Xa
 
             var inputPath = Path.Combine("C:\\", "samples", "video0.mp4");
             var outputPath = Path.Combine("C:\\", "samples", "result.png");
-            var source = new VideoInfo(inputPath);
             var size = new Size(source.VideoProperties.Width, source.VideoProperties.Height);
             var captureTime = TimeSpan.FromSeconds(2);
             var conversionResult = await new Conversion()
