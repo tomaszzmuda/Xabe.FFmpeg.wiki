@@ -2,6 +2,7 @@
 
 ## Features ##
 * [Getting video properties](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Getting-video-properties)
+* [Adding subtitles](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Adding-subtitles)
 * [Extracting audio](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Extracting-audio)
 * [Extracting video](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Extracting-video)
 * [Changing size](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Changing-size)
