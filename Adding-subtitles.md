@@ -13,7 +13,8 @@ First of it is to burn it into video. Next one is to add new stream with subtitl
 
 Or
 
-`bool result = await ConversionHelper.BurnSubtitle(input, output, Resources.Subtitle).Start();`
+    bool result = await ConversionHelper.BurnSubtitle(input, output, Resources.Subtitle)
+    											.Start();
 
 
 ## Add subtitle ##
