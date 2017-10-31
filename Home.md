@@ -19,5 +19,4 @@
 * [Gifs](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Gifs)
 * [Own arguments](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Own-arguments)
 * [Process control](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversion-control)
-* [Queue conversions](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Queue-conversions)
 * [Watermarks](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Watermarks)
