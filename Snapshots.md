@@ -1,3 +1,5 @@
+# Snapshot #
+
 The simplest way to get snapshot is by **ConversionHelper**:
 
     var inputPath = Path.Combine("C:\\", "samples", "video0.mp4");
