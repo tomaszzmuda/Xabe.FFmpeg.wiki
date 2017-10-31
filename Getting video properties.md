@@ -20,17 +20,17 @@ Property **Properties** stores information about:
 - Screen ratio
 - Framerate
 
-        string testVideoPath = Path.Combine("D:\\", "Temp", "input.mp4");
-        IMediaInfo mediaInfo = new MediaInfo(testVideoPath);
-        Console.Out.Write($"Video fullName : {mediaInfo.FileInfo.FullName}{Environment.NewLine}" +
-                          $"Video root : {Path.GetDirectoryName(mediaInfo.FileInfo.FullName)}{Environment.NewLine}" +
-                          $"Video name: {mediaInfo.FileInfo.Name}{Environment.NewLine}" +
-                          $"Video extension : {mediaInfo.FileInfo.Extension}{Environment.NewLine}" +
-                          $"Video duration : {mediaInfo.Properties.VideoDuration}{Environment.NewLine}" +
-                          $"Video format : {mediaInfo.Properties.VideoFormat}{Environment.NewLine}" +
-                          $"Audio format : {mediaInfo.Properties.AudioFormat}{Environment.NewLine}" +
-                          $"Audio duration : {mediaInfo.Properties.AudioDuration}{Environment.NewLine}" +
-                          $"Aspect Ratio : {mediaInfo.Properties.Ratio}{Environment.NewLine}" +
-                          $"Framerate : {mediaInfo.Properties.Ratio} fps{Environment.NewLine}" +
-                          $"Resolution : {mediaInfo.Properties.Width} x {mediaInfo.Properties.Height}{Environment.NewLine}" +
-                          $"Size : {mediaInfo.Properties.Size} b");
+		string testVideoPath = Path.Combine("D:\\", "Temp", "input.mp4");
+		IMediaInfo mediaInfo = new MediaInfo(testVideoPath);
+		Console.Out.Write($"Video fullName : {mediaInfo.FileInfo.FullName}{Environment.NewLine}" +
+		      $"Video root : {Path.GetDirectoryName(mediaInfo.FileInfo.FullName)}{Environment.NewLine}" +
+		      $"Video name: {mediaInfo.FileInfo.Name}{Environment.NewLine}" +
+		      $"Video extension : {mediaInfo.FileInfo.Extension}{Environment.NewLine}" +
+		      $"Video duration : {mediaInfo.Properties.VideoDuration}{Environment.NewLine}" +
+		      $"Video format : {mediaInfo.Properties.VideoFormat}{Environment.NewLine}" +
+		      $"Audio format : {mediaInfo.Properties.AudioFormat}{Environment.NewLine}" +
+		      $"Audio duration : {mediaInfo.Properties.AudioDuration}{Environment.NewLine}" +
+		      $"Aspect Ratio : {mediaInfo.Properties.Ratio}{Environment.NewLine}" +
+		      $"Framerate : {mediaInfo.Properties.Ratio} fps{Environment.NewLine}" +
+		      $"Resolution : {mediaInfo.Properties.Width} x {mediaInfo.Properties.Height}{Environment.NewLine}" +
+		      $"Size : {mediaInfo.Properties.Size} b");
