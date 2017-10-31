@@ -1,4 +1,4 @@
-Queue# Xabe.FFmpeg wiki #
+# Xabe.FFmpeg wiki #
 
 ## Features ##
 * [Getting media properties](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Getting-media-properties)
