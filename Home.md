@@ -11,7 +11,7 @@
 * [Splitting video](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Splitting-video)
 * [Snapshots](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Snapshots)
 * [Gifs](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Gifs)
-* 
+
 ## To do ##
 * [Adding audio](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Adding-audio)
 * [Change video speed](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Change-speed)
