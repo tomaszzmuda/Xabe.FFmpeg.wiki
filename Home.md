@@ -10,13 +10,13 @@
 * [Reversing audio and video](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Reversing-media)
 * [Splitting video](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Splitting-video)
 * [Snapshots](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Snapshots)
-
+* [Gifs](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Gifs)
+* 
 ## To do ##
 * [Adding audio](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Adding-audio)
 * [Change video speed](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Change-speed)
 * [Concatenate videos](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Concatenate-videos)
 * [Conversions](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversions)
-* [Gifs](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Gifs)
 * [Own arguments](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Own-arguments)
 * [Process control](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversion-control)
 * [Watermarks](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Watermarks)
