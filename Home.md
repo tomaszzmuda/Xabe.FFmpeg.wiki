@@ -14,9 +14,9 @@
 * [Change speed](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Change-speed)
 * [Watermarks](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Watermarks)
 * [Own arguments](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Own-arguments)
+* [Conversion](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversion)
 
 ## To do ##
 * [Adding audio](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Adding-audio)
 * [Concatenate videos](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Concatenate-videos)
-* [Conversions](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversions)
-* [Process control](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversion-control)
+* [Conversion helper](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversion-helper)
