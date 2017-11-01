@@ -12,7 +12,7 @@ Example of use watermarks:
 
 ![](assets/watermark.png)
 
-This effect could be possible using **ConversionHelper.SetWatermark** too.
+This effect could be possible using **ConversionHelper.SetWatermark** too:
 
     string output = Path.ChangeExtension(Path.GetTempFileName(), Extensions.Mp3);
     bool result = await ConversionHelper.SetWatermark(Resources.Mp4WithAudio, Resources.PngSample, Position.Center, output).Start();
