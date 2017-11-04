@@ -16,7 +16,8 @@
 * [Watermarks](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Watermarks)
 * [Own arguments](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Own-arguments)
 * [Conversion](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversion)
+* [Changing video format](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Changing-video-format)
+* [Concatenate videos](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Concatenate-videos)
 
 ## To do ##
-* [Concatenate videos](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Concatenate-videos)
 * [Conversion helper](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversion-helper)
