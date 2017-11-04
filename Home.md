@@ -3,6 +3,7 @@
 ## Features ##
 * [Getting media properties](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Getting-media-properties)
 * [Adding subtitles](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Adding-subtitles)
+* [Adding audio](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Adding-audio)
 * [Conversions queue](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Queue)
 * [Extracting audio](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Extracting-audio)
 * [Extracting video](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Extracting-video)
@@ -17,6 +18,5 @@
 * [Conversion](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversion)
 
 ## To do ##
-* [Adding audio](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Adding-audio)
 * [Concatenate videos](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Concatenate-videos)
 * [Conversion helper](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversion-helper)
