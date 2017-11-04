@@ -1,7 +1,5 @@
 # Concatenate videos #
 
-# Extracting audio #
-
 The simplest way to concatenate video files is by **ConversionHelper**:
 
     string inputVideoPath0 = Path.Combine("C:\\", "Temp", "video0.mp4");
