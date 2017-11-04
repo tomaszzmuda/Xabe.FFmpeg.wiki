@@ -10,11 +10,15 @@ The simplest way to concatenate video files is by **ConversionHelper**:
     string outputPath = Path.Combine("C:\\", "Temp", "result.mp4");
     var conversionResult = await ConversionHelper.Concatenate(outputPath, inputVideoPath0, inputVideoPath1, inputVideoPath2);
 
-It is possible with [Conversion](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversion) too but input should be in *.ts format:
+It is possible with [Conversion](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversion) too but input should be in *.ts format (conversion is just included in ConversionHelper method. To convert look at [Changing video format](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Changing-video-format)):
 
-    string inputVideoPath = Path.Combine("D:\\", "Temp", "input.mp4");
-    string outputAudioPath = Path.Combine("D:\\", "Temp", "audio.mp3");
-    var conversionResult = await new Conversion().SetInput(inputVideoPath)
-		 .DisableChannel(Channel.Video)
-		 .SetOutput(outputAudioPath)
-		 .Start();
+    string inputVideoPath0 = Path.Combine("C:\\", "Temp", "video0.ts");
+    string inputVideoPath1 = Path.Combine("C:\\", "Temp", "video1.ts");
+    string outputPath = Path.Combine("C:\\", "Temp", "result.mp4");
+    var tsPathList = new[] { inputVideoPath0, inputVideoPath1 };
+    var conversionResult = await new Conversion()
+                .Concat(tsPathList)
+                .StreamCopy(Channel.Both)
+                .SetBitstreamFilter(Channel.Audio, Filter.Aac_AdtstoAsc)
+                .SetOutput(outputPath)
+                .Start()
