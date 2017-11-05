@@ -14,7 +14,7 @@
 More conversion types is possible by [Conversion](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversion):
 
      string inputVideoPath = Path.Combine("C:\\", "Temp", "input.mp4");
-            string outputPathTs = Path.Combine("C:\\", "Temp", "result.ts");
+     string outputPathTs = Path.Combine("C:\\", "Temp", "result.ts");
 
      await new Conversion()
                 .SetInput(inputVideoPath)
