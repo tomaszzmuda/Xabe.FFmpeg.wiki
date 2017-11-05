@@ -2,7 +2,6 @@
 
 ## Features ##
 * [Conversion helper](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversion-helper)
-
 * [Getting media properties](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Getting-media-properties)
 * [Adding subtitles](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Adding-subtitles)
 * [Adding audio](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Adding-audio)
