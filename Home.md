@@ -1,6 +1,8 @@
 # Xabe.FFmpeg wiki #
 
 ## Features ##
+* [Conversion helper](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversion-helper)
+
 * [Getting media properties](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Getting-media-properties)
 * [Adding subtitles](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Adding-subtitles)
 * [Adding audio](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Adding-audio)
@@ -18,6 +20,3 @@
 * [Conversion](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversion)
 * [Changing video format](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Changing-video-format)
 * [Concatenate videos](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Concatenate-videos)
-
-## To do ##
-* [Conversion helper](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki/Conversion-helper)
