@@ -19,7 +19,7 @@
 - [Gifs](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki#gifs)
 - [Own arguments](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki#own-arguments)
 - [Conversions queue](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki#conversions-queue)
-
+- [Converting subtitles](https://github.com/tomaszzmuda/Xabe.FFmpeg/wiki#converting-subtitles)
 
 ## Getting media properties ##
 
@@ -496,3 +496,10 @@ OnConverted:
 	{
 		System.Console.Out.WriteLine($"File {number}/{count} converted into {conversion.OutputFilePath}");
 	};
+
+## Converting subtitles ##
+
+One of FFmpeg functionality is conversion of subtitles. Xabe.FFmpeg provides some methods to handle subtitles. First of it, it's class **Xabe.FFmpeg.Subtitle**. It has only one method **Convert**.
+
+	var subtitleFormat = SubtitleFormat.SRT;
+    bool conversionResult = await new Subtitle(Resources.SubtitleSrt).Convert(outputPath, subtitleFormat);
