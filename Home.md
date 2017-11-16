@@ -445,7 +445,17 @@ Example of use:
 
 It is impossible to wrap all funcionality of FFmpeg in C#. To perform more complex tasks it will be necessary to pass your own arugments directly to FFmpeg.
 
-Simplest conversion, from one extension to another can be obtained in this way:
+If you want to add additional parameter to IConversion use **AddParameter** method. All parameters added in this way will go near the end of ffmpeg arguments, just before output parameter. This code add 3 parameters to conversion: **-ss** (start position), **-t** (duration) and **-s** (size).
+
+	bool conversionResult = await new Conversion().SetInput(Resources.MkvWithAudio)
+	  .AddParameter($"-ss {TimeSpan.FromSeconds(1)} -t {TimeSpan.FromSeconds(1)}")
+	  .AddParameter("-s 1920x1080")
+	  .SetOutput(outputPath)
+	  .Start();
+
+	//Output ffmpeg arguments should look like "ffmpeg.exe -i sample.mkv -ss 1 -t 1 -s 1920x1080 output.mp4"
+
+Also your can pass only your own arguments, without helping from IConversion class. Simplest conversion, from one format to another can be obtained in this way:
 
 	string inputFile = Path.Combine(Environment.CurrentDirectory, "Resources", "SampleVideo_360x240_1mb.mkv");
     string outputPath = Path.ChangeExtension(Path.GetTempFileName(), Extensions.Mp4);
