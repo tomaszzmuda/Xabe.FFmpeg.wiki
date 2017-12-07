@@ -207,9 +207,13 @@ First of it is to burn it into video. Next one is to add new stream with subtitl
 
 ### Burning subtitles ###
 
+**IConversion.SetSubtitle** method allows to burn subtitle into video. Encoding arameter has to be added only if subtitle encoding is other than UTF-8. Styles and size of subtitles can be changed too.
+
+	//IConversion SetSubtitle(string subtitlePath, string encode, string style, Size originalSize);
+
     bool conversionResult = await new Conversion()
         .SetInput(Resources.MkvWithAudio)
-        .SetSubtitle(Resources.Subtitle)
+        .SetSubtitle(Resources.SubtitleSrt, "UTF-8", "Fontsize=20,PrimaryColour=&H00ffff&,MarginV=30", new Size(1024, 768))
         .SetOutput(outputPath)
         .Start();
 
